@@ -58,13 +58,13 @@ My research interests include Large Language Models (LLMs), Agents, Distributed 
 
 ## LLMs & Agent
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI'2026 Findings</div><img src='images/CoCA_framework.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI'2026</div><img src='images/CoCA_framework.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**Leaving the Past Behind: Breaking Personalization Inertia in Long-Term LLM Agents**
+**Learning What to Activate: Combinatorial Capability Allocation for Long-Horizon Multimodal Agents**
 
--  **Wenhao Yuan**, Chenchen Lin, Jian Chen, Weijie Liu, Jinfeng Xu, Shuo Yang, Edith Cheuk Han Ngai
--  [[Paper]](https://aclanthology.org/2026.findings-emnlp.1744/)
+-  **Wenhao Yuan**, Chenchen Lin, Jian Chen, Jinfeng Xu, Shuo Yang, Edith Cheuk-Han Ngai
+-  [[Paper]]
 
 </div>
 </div>
