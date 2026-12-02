@@ -31,21 +31,21 @@ My research interests include Large Language Models (LLMs), Agents, Distributed 
 	  <div style="height:310px; width:100%; overflow:auto;">
 		<p>[12.2026] 🎉 One first-author paper and two collaborative papers got accepted at <strong>AAAI'2027</strong>. Congratulations to <a href="https://cc-lynn.github.io/ChenchenLin.github.io/" target="_blank">Chenchen</a> and <a href="https://jinfeng-xu.github.io/" target="_blank">Jinfeng</a>!</p>
 		<p>[11.2026] 🎉 Two collaborative papers got accepted at <strong>WSDM'2027</strong> (Main*1, Findings*1) and one collaborative paper got accepted at <strong>KDD'2027</strong>. Congratulations to <a href="https://jinfeng-xu.github.io/" target="_blank">Jinfeng</a>!</p>
-		<p>[08.2026] 🎉 One first-author paper <strong>Pivot</strong> got accepted at <strong>EMNLP'2026 Findings</strong> and one collaborative paper got accepted at <strong>EMNLP'2026 Main Conference</strong>. Congratulations to <a href="https://vinnyliu0817.github.io/" target="_blank">Weijie</a>!</p>
-		<p>[08.2026] 🎉 One co-first-author paper <strong>FedSGA</strong> and one collaborative paper got accepted at <strong>CIKM'2026</strong>. Congratulations to <a href="https://jinfeng-xu.github.io/" target="_blank">Jinfeng</a>!</p>
-		<p>[06.2026] 🎉 One first-author paper <strong>FedFMX</strong> got accepted at <strong>ECCV'2026</strong>!</p>
+		<p>[08.2026] 🎉 One first-author paper got accepted at <strong>EMNLP'2026 Findings</strong> and one collaborative paper got accepted at <strong>EMNLP'2026 Main Conference</strong>. Congratulations to <a href="https://vinnyliu0817.github.io/" target="_blank">Weijie</a>!</p>
+		<p>[08.2026] 🎉 One co-first-author paper and one collaborative paper got accepted at <strong>CIKM'2026</strong>. Congratulations to <a href="https://jinfeng-xu.github.io/" target="_blank">Jinfeng</a>!</p>
+		<p>[06.2026] 🎉 One first-author paper got accepted at <strong>ECCV'2026</strong>!</p>
 		<p>[04.2026] 🎉 One collaborative paper got accepted at <strong>ICML'2026</strong>. Congratulations to <a href="https://cccccj-03.github.io/" target="_blank">Jian Chen</a>!</p> 
-		<p>[04.2026] 🎉 One first-author paper <strong>Veroic</strong> got accepted at <strong>KnowFM@ACL'2026</strong>!</p> 
-		<p>[04.2026] 🎉 One first-author paper <strong>SAVeR</strong> got accepted at <strong>ACL'2026</strong>!</p> 
+		<p>[04.2026] 🎉 One first-author paper got accepted at <strong>KnowFM@ACL'2026</strong>!</p> 
+		<p>[04.2026] 🎉 One first-author paper got accepted at <strong>ACL'2026</strong>!</p> 
 		<p>[03.2026] 🎉 One collaborative paper got accepted by <strong>IEEE Transactions on Cloud Computing (TCC)</strong>. Congratulations to Chenchen!</p>
-		<p>[02.2026] 🎉 One collaborative paper <strong>FedFIP</strong> got accepted at <strong>CVPR'2026</strong>. Congratulations to Chenchen!</p>
-        <p>[10.2025] 🎉 One collaborative paper <strong>FedCMAB</strong> got accepted at <strong>CloudCom'2025</strong> and received the <strong>Best Paper Runner-up Award</strong>!</p> 
-		<p>[08.2025] 🎉 One first-author paper <strong>FedAgile</strong> got accepted at <strong>CIKM'2025(Oral)</strong>!</p> 
+		<p>[02.2026] 🎉 One collaborative paper got accepted at <strong>CVPR'2026</strong>. Congratulations to Chenchen!</p>
+        <p>[10.2025] 🎉 One collaborative paper got accepted at <strong>CloudCom'2025</strong> and received the <strong>Best Paper Runner-up Award</strong>!</p> 
+		<p>[08.2025] 🎉 One first-author paper got accepted at <strong>CIKM'2025(Oral)</strong>!</p> 
 	    <p>[07.2025] 🎉 I am serving as a Track Chair for the Special Section <a href="http://www.cloudcom2025.org/secure-ml-workshop" target="_blank">''<strong>Secure and Efficient Distributed Machine Learning in Cloud Computing</strong>''</a> held at <a href="http://www.cloudcom2025.org/index" target="_blank"><strong>The 16th IEEE International Conference on Cloud Computing Technology and Science @ IEEE CloudCom 2025</strong></a>. </p>
 	    <p>[06.2025] 🎉 Honored to be selected as Excellent Graduate in SYSU (<strong>Top 5%</strong>)!</p>
-	    <p>[03.2025] 🎉 One first-author paper <strong>FedPCS</strong> got accepted by <strong>IEEE Transactions on Networking (ToN)</strong>!</p>
-	    <p>[05.2024] 🎉 One co-first-author paper <strong>FedEnt</strong> got accepted by <strong>IEEE Transactions on Mobile Computing (TMC)</strong>!</p>
-	    <p>[03.2024] 🎉 One first-author paper <strong>QI-DPFL</strong> got accepted at <strong>IJCNN'2024(Oral)</strong>!</p>
+	    <p>[03.2025] 🎉 One first-author paper got accepted by <strong>IEEE Transactions on Networking (ToN)</strong>!</p>
+	    <p>[05.2024] 🎉 One co-first-author paper got accepted by <strong>IEEE Transactions on Mobile Computing (TMC)</strong>!</p>
+	    <p>[03.2024] 🎉 One first-author paper got accepted at <strong>IJCNN'2024(Oral)</strong>!</p>
 	    <p>[10.2023] 🎉 One collaborative paper got accepted at <strong>QSHINE'2023</strong> and received <strong>Best Paper Award</strong>!</p>
 	  </div>
 	</div>
@@ -58,7 +58,7 @@ My research interests include Large Language Models (LLMs), Agents, Distributed 
 
 ## LLMs & Agent
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI'2026</div><img src='images/CoCA_framework.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI'2027</div><img src='images/CoCA_framework.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Learning What to Activate: Combinatorial Capability Allocation for Long-Horizon Multimodal Agents**
