@@ -64,7 +64,7 @@ My research interests include Large Language Models (LLMs), Agents, Distributed 
 **Learning What to Activate: Combinatorial Capability Allocation for Long-Horizon Multimodal Agents**
 
 -  **Wenhao Yuan**, Chenchen Lin, Jian Chen, Jinfeng Xu, Shuo Yang, Edith Cheuk-Han Ngai
--  [[Paper]]
+-  [Paper]
 
 </div>
 </div>
