@@ -59,13 +59,24 @@ My research interests include Large Language Models (LLMs), Agents, Distributed 
 
 ## LLMs & Agent
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR'2027</div><img src='images/LATCH_framework.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics**
+
+-  **Wenhao Yuan**, Chenchen Lin, Jian Chen, Jinfeng Xu, Shujie Li, Edith Cheuk-Han Ngai
+-  [Paper]
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI'2027</div><img src='images/CoCA_framework.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Learning What to Activate: Combinatorial Capability Allocation for Long-Horizon Multimodal Agents**
 
 -  **Wenhao Yuan**, Chenchen Lin, Jian Chen, Jinfeng Xu, Shuo Yang, Edith Cheuk-Han Ngai
--  [Paper]
+-  [[Paper]](https://arxiv.org/abs/2609.27869)
 
 </div>
 </div>
